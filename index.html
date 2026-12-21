@@ -3,15 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pixtrio — 为 Mac 打造的原生批量图片压缩</title>
-<meta name="description" content="Pixtrio 是原生 Mac 批量图片压缩工具：把图片或整个文件夹拖进来，选好输出格式和画质，按一下，整批就在原图旁边变小。全程在本机完成，无网络权限、无账号、无订阅。">
+<title>onekilohz — Mac 应用</title>
+<meta name="description" content="onekilohz 的 Mac 应用：Pixtrio 原生批量图片压缩，Rightrio Finder 右键工具。原生、专注、离线优先。">
 <meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0e0d12" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="assets/favicon.png" type="image/png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="alternate" hreflang="zh-CN" href="https://onekilohz.github.io/pixtrio-site/index.html">
-<link rel="alternate" hreflang="en" href="https://onekilohz.github.io/pixtrio-site/en/index.html">
-<link rel="alternate" hreflang="x-default" href="https://onekilohz.github.io/pixtrio-site/index.html">
+<link rel="icon" href="assets/site-mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/site-mark-180.png">
+<link rel="canonical" href="https://onekilohz.github.io/pixtrio-site/">
+<link rel="alternate" hreflang="zh-CN" href="https://onekilohz.github.io/pixtrio-site/">
+<link rel="alternate" hreflang="en" href="https://onekilohz.github.io/pixtrio-site/en/">
+<link rel="alternate" hreflang="x-default" href="https://onekilohz.github.io/pixtrio-site/">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -19,13 +20,13 @@
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="index.html">
-      <img src="assets/icon-64.png" alt="" width="28" height="28">
-      <span>Pixtrio</span>
+      <img src="assets/site-mark.svg" alt="" width="28" height="28">
+      <span>onekilohz</span>
     </a>
     <nav class="site-nav" aria-label="主导航">
-      <a href="index.html" aria-current="page">产品</a>
-      <a href="privacy.html">隐私</a>
-      <a href="support.html">支持</a>
+      <a href="index.html" aria-current="page">应用</a>
+      <a href="pixtrio/index.html">Pixtrio</a>
+      <a href="rightrio/index.html">Rightrio</a>
       <a class="lang" href="en/index.html" hreflang="en" lang="en">English</a>
     </nav>
   </div>
@@ -36,86 +37,53 @@
   <section class="hero">
     <div class="wrap">
       <div class="hero-inner">
-        <img class="hero-icon" src="assets/icon-256.png" alt="Pixtrio 应用图标" width="92" height="92">
-        <h1>Pixtrio</h1>
-        <p class="subtitle">为 Mac 打造的原生批量图片压缩工具。</p>
-        <p class="lede">把图片或整个文件夹拖进来，选好输出格式和画质，按一下，整批就在原图旁边变小。<br>全程在你自己的 Mac 上完成。</p>
+        <p class="badge"><span class="dot"></span>onekilohz · 独立 Mac 应用</p>
+        <h1>为 Mac 做的小工具。</h1>
+        <p class="lede">不追求大而全，只把每天都会用的那一下收紧一点。这里有两款应用：Pixtrio 让图片更小，Rightrio 让 Finder 更顺手。</p>
         <div class="grab">
-          <!-- TODO: 上架后把 span 换成 <a class="btn btn-primary" href="{{APP_STORE_LINK}}">，文案改回「在 Mac App Store 获取」 -->
-          <span class="btn btn-primary" role="button" aria-disabled="true">即将上架</span>
-          <a class="btn btn-ghost" href="support.html">了解功能</a>
+          <a class="btn btn-primary" href="#apps">查看应用</a>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section showcase">
-    <div class="wrap">
-      <figure class="window-figure">
-        <img src="assets/app-window-zh.webp" alt="Pixtrio 主窗口" width="1600" height="1039">
-      </figure>
-    </div>
-  </section>
-
-  <section class="section">
+  <section class="section" id="apps">
     <div class="wrap">
       <div class="section-head">
-        <h2>为什么是 Pixtrio</h2>
+        <h2>应用</h2>
+        <p>两款原生 Mac 应用，一个让图片更轻，一个让 Finder 更快。</p>
       </div>
-      <div class="grid">
-        <article class="card">
-          <span class="ico" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2.5"/><path d="M7 13l3-3 3 3 2-2 2 2"/><path d="M8 21h8"/></svg>
-          </span>
-          <h3>原生，不是壳</h3>
-          <p>原生 SwiftUI，Universal 构建，Apple 芯片与 Intel 都能跑；macOS 14.0 起；11 种界面语言，深色浅色跟随系统。</p>
+      <div class="app-grid">
+        <article class="app-card">
+          <div class="app-card-head">
+            <img class="app-card-icon" src="assets/icon-256.png" alt="Pixtrio 应用图标" width="64" height="64">
+            <div>
+              <h2>Pixtrio</h2>
+              <p class="app-kicker">Mac 批量图片压缩</p>
+            </div>
+          </div>
+          <p class="app-desc">原生批量图片压缩工具：AVIF、JPEG、WebP、PNG 输出；画质、尺寸、动图一次搞定。全程在你的 Mac 上处理。</p>
+          <div class="app-actions">
+            <a class="btn btn-primary" href="pixtrio/index.html">查看 Pixtrio</a>
+            <a class="btn btn-ghost" href="https://apps.apple.com/app/pixtrio/id6834342580">Mac App Store</a>
+          </div>
+          <p class="app-meta"><a href="privacy.html">隐私政策</a><a href="support.html">支持</a></p>
         </article>
-        <article class="card">
-          <span class="ico" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 4v5c0 4.2-2.9 7.6-7 9-4.1-1.4-7-4.8-7-9V7l7-4z"/><path d="M9 12l2 2 4-4"/></svg>
-          </span>
-          <h3>完全离线</h3>
-          <p>应用没有申请任何网络权限，不上传、不需要账号、没有遥测。图片只在你本机被读取、压缩、写回你指定的位置。</p>
-        </article>
-        <article class="card">
-          <span class="ico" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M6 9h12"/><path d="M6 15h12"/></svg>
-          </span>
-          <h3>一次买断</h3>
-          <p>买一次，之后不再付费。没有内购，没有订阅，没有广告。</p>
-        </article>
-        <article class="card">
-          <span class="ico" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="8" height="14" rx="2"/><rect x="13" y="5" width="8" height="8" rx="2"/><path d="M13 17h8"/></svg>
-          </span>
-          <h3>一批，不是一张</h3>
-          <p>拖入图片或整个文件夹，子文件夹会递归扫描；每张图一行，格式、宽高、体积、用时和节省比例都在同一行里对着看，只给真正变化的列画箭头。</p>
-        </article>
-      </div>
-    </div>
-  </section>
 
-  <section class="section">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>一次能做什么</h2>
-      </div>
-      <div class="grid">
-        <article class="card">
-          <h3>读得进 8 类图片</h3>
-          <p>JPG、PNG（含 APNG）、GIF、WebP、AVIF、BMP、HEIC/HEIF、TIFF。</p>
-        </article>
-        <article class="card">
-          <h3>写得出 5 个选项</h3>
-          <p>原格式、AVIF、JPEG、WebP、PNG。</p>
-        </article>
-        <article class="card">
-          <h3>默认不变小，就保留原图</h3>
-          <p>结果不比原图小的时候，保留原图、丢掉结果，避免产出越压越大的文件。</p>
-        </article>
-        <article class="card">
-          <h3>覆盖了也留后路</h3>
-          <p>打开「替换原文件」之后，本次会话内可以一键恢复整批原图。</p>
+        <article class="app-card">
+          <div class="app-card-head">
+            <img class="app-card-icon" src="assets/rightrio-icon-256.png" alt="Rightrio 应用图标" width="64" height="64">
+            <div>
+              <h2>Rightrio</h2>
+              <p class="app-kicker">Finder 右键工具</p>
+            </div>
+            <span class="app-status">即将上架</span>
+          </div>
+          <p class="app-desc">在 Finder 右键里新建文件、在终端应用中打开当前文件夹或复制路径。权限按文件夹授予，只访问你允许的位置。</p>
+          <div class="app-actions">
+            <a class="btn btn-primary" href="rightrio/index.html">了解 Rightrio</a>
+          </div>
+          <p class="app-meta"><a href="rightrio/privacy.html">隐私政策</a><a href="rightrio/support.html">支持</a></p>
         </article>
       </div>
     </div>
@@ -124,13 +92,11 @@
   <section class="section">
     <div class="wrap">
       <div class="section-head">
-        <h2>为什么做它</h2>
-        <p>同类工具要么把图片传到网上，要么把设置摊在三个弹窗里。Pixtrio 只做两件事：一批图一次交代清楚，压缩结果一眼能验。</p>
+        <h2>关于 onekilohz</h2>
       </div>
-      <div class="grab">
-        <span class="btn btn-primary" role="button" aria-disabled="true">即将上架</span>
-        <a class="btn btn-ghost" href="privacy.html">隐私政策</a>
-        <a class="btn btn-ghost" href="support.html">获得支持</a>
+      <div class="about-site">
+        <p>onekilohz 是 Zhiyu Chen 的独立软件品牌。这里的应用都由一个人设计、开发与维护，优先选择原生、离线可用和清晰的权限边界。</p>
+        <p>这个网站是纯静态页面：没有 Cookie、统计脚本和外部字体。</p>
       </div>
     </div>
   </section>
@@ -139,8 +105,13 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <p>Pixtrio · <a href="privacy.html">隐私政策</a> · <a href="support.html">支持</a> · <a class="lang" href="en/index.html" hreflang="en" lang="en">English</a></p>
-    <p>© 2026 Pixtrio. All rights reserved.</p>
+    <nav aria-label="页脚导航">
+      <a href="index.html">所有应用</a>
+      <a href="pixtrio/index.html">Pixtrio</a>
+      <a href="rightrio/index.html">Rightrio</a>
+      <a class="lang" href="en/index.html" hreflang="en" lang="en">English</a>
+    </nav>
+    <p>© 2026 onekilohz</p>
   </div>
 </footer>
 

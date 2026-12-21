@@ -1,4 +1,4 @@
-/* Pixtrio 站点样式 — 纯静态、无外部依赖、跟随系统深浅色 */
+/* onekilohz 站点样式 — 纯静态、无外部依赖、跟随系统深浅色 */
 
 :root {
   color-scheme: light dark;
@@ -594,3 +594,68 @@ main { display: block; }
 }
 .btn-mail svg { width: 18px; height: 18px; flex: none; color: var(--accent); }
 .btn-mail:hover { text-decoration: none; border-color: var(--accent); color: var(--accent); }
+
+/* ---------- onekilohz: 统一应用首页 ---------- */
+.site-nav { flex-wrap: wrap; justify-content: flex-end; row-gap: 6px; }
+
+.app-grid {
+  display: grid;
+  gap: 22px;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+}
+.app-card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 28px;
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  transition: transform 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+.app-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  box-shadow: var(--shadow-md);
+}
+.app-card-head { display: flex; align-items: center; gap: 16px; }
+.app-card-icon {
+  width: 64px; height: 64px;
+  flex: none;
+  border-radius: 15px;
+  box-shadow: var(--shadow-sm);
+}
+.app-card h2 { margin: 0; font-size: 25px; line-height: 1.2; letter-spacing: -0.02em; }
+.app-kicker { margin: 4px 0 0; color: var(--ink-3); font-size: 13.5px; }
+.app-status {
+  margin-left: auto;
+  align-self: flex-start;
+  padding: 3px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 12.5px;
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+.app-desc { margin: 0; color: var(--ink-2); font-size: 15.5px; line-height: 1.68; }
+.app-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; }
+.app-actions .btn { padding: 9px 16px; font-size: 15px; }
+.app-meta { display: flex; flex-wrap: wrap; gap: 16px; margin: -4px 0 0; font-size: 14px; }
+.app-meta a { color: var(--ink-3); }
+.app-meta a:hover { color: var(--ink); }
+.about-site { max-width: 720px; }
+.about-site p { margin: 0 0 14px; color: var(--ink-2); }
+.about-site p:last-child { margin-bottom: 0; }
+
+@media (max-width: 640px) {
+  .app-grid { grid-template-columns: 1fr; }
+  .app-card { padding: 22px; }
+  .app-card-head { flex-wrap: wrap; }
+}
+.hero .badge { margin: 0 0 22px; }
+
+@media (max-width: 640px) {
+  .site-header .wrap { flex-wrap: wrap; row-gap: 8px; padding-top: 10px; padding-bottom: 10px; }
+  .site-nav { width: 100%; justify-content: flex-start; }
+}

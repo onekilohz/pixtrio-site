@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — Rightrio</title>
+<meta name="description" content="Rightrio support: enabling the Finder extension, folder access, terminal apps, and common questions.">
+<meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e0d12" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../../assets/site-mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/site-mark-180.png">
+<link rel="canonical" href="https://onekilohz.github.io/pixtrio-site/en/rightrio/support.html">
+<link rel="alternate" hreflang="zh-CN" href="https://onekilohz.github.io/pixtrio-site/rightrio/support.html">
+<link rel="alternate" hreflang="en" href="https://onekilohz.github.io/pixtrio-site/en/rightrio/support.html">
+<link rel="alternate" hreflang="x-default" href="https://onekilohz.github.io/pixtrio-site/rightrio/support.html">
+<link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">
+      <img src="../../assets/site-mark.svg" alt="" width="28" height="28">
+      <span>onekilohz</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../index.html">Apps</a>
+      <a href="../pixtrio/index.html">Pixtrio</a>
+      <a href="index.html" aria-current="page">Rightrio</a>
+      <a class="lang" href="../../rightrio/support.html" hreflang="zh-CN" lang="zh-CN">中文</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page">
+  <div class="wrap">
+    <div class="page-head">
+      <h1>Rightrio Support</h1>
+      <p class="meta">A problem, an idea, or just wondering whether a behavior is intentional? Send us an email.</p>
+    </div>
+
+    <div class="contact-box contact-top">
+      <p>Support and feedback</p>
+      <p class="mail"><a class="btn-mail" href="mailto:42_raisins.finer@icloud.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7.2l8.5 6 8.5-6"/></svg>Email support</a></p>
+    </div>
+
+    <div class="prose">
+      <h2 id="requirements">Requirements</h2>
+      <ul>
+        <li>macOS 27 or later</li>
+        <li>Apple silicon Mac</li>
+        <li>The main app and Finder extension are included in one download; the extension is not a separate app</li>
+      </ul>
+
+      <h2 id="start">Getting started</h2>
+      <ol class="steps">
+        <li>Open Rightrio and check the extension status in Settings → Finder Menu. If it is not enabled, click Open Settings.</li>
+        <li>In System Settings → General → Login Items &amp; Extensions, enable the Rightrio Finder extension.</li>
+        <li>Right-click an empty area in Finder to create a file; right-click a folder or selected items to open a terminal or copy a path.</li>
+      </ol>
+
+      <h2 id="folders">Folder access</h2>
+      <p>Rightrio accesses only folders you allow. The first time you use New File or Open in Terminal in a folder that has not been authorized, macOS opens a file picker at the current folder. After you click Allow, that folder and its subfolders remain available until you remove it in Settings → Finder Menu → Folder Access.</p>
+      <p>Copy Path does not require folder access.</p>
+    </div>
+
+    <h2 class="faq-title" id="faq">Frequently asked questions</h2>
+    <div class="faq">
+      <details>
+        <summary>Why don’t I see Rightrio in Finder’s right-click menu?</summary>
+        <p>First check that the Finder extension is enabled. Open Rightrio’s Settings → Finder Menu; if it is not active, click Open Settings and turn Rightrio on. Finder may need a new Finder window before the menu refreshes.</p>
+        <p>New File appears only when you right-click an empty area in Finder, just like New Folder. When you right-click files or folders, you will see the terminal and path-related commands.</p>
+      </details>
+      <details>
+        <summary>Why does a folder picker appear?</summary>
+        <p>Rightrio runs in the App Sandbox and can only access folders you explicitly allow. The first time you use a command that needs file access in a folder, macOS asks for confirmation. After you click Allow, Rightrio remembers that choice and does not ask again.</p>
+        <p>Add or remove folders at any time in Settings → Finder Menu → Folder Access. After removal, Rightrio can no longer access that folder.</p>
+      </details>
+      <details>
+        <summary>How do terminal app menu items work?</summary>
+        <p>Enable terminal apps in Settings → Terminal Apps: with exactly one enabled, the context menu shows “Open in &lt;app name&gt;”; with two or more enabled, it shows an “Open in Terminal” submenu in list order; with none enabled, no terminal item is shown.</p>
+        <p>System Terminal is the only item by default. Click Add Terminal App to choose a local <code>.app</code>, use switches to enable or disable apps, drag to reorder, or restore the defaults.</p>
+      </details>
+      <details>
+        <summary>Which file types are supported?</summary>
+        <p>The 12 built-ins are Text, Markdown, JSON, YAML, CSV, HTML, CSS, Python, Shell, Word, Excel, and PowerPoint.</p>
+        <p>In Settings → New File you can also add a custom extension and choose a template for that format. Templates are copied into the App Group, so removing the original file later does not break them.</p>
+      </details>
+      <details>
+        <summary>Does Rightrio use the network or collect usage data?</summary>
+        <p>No. Rightrio has no network access, no account system, and no analytics, advertising, or crash-reporting SDK. Read the <a href="privacy.html">privacy policy</a>.</p>
+      </details>
+      <details>
+        <summary>How do I remove folder access or clear local data?</summary>
+        <p>Remove a folder with the minus button in Settings → Finder Menu → Folder Access. To clear all settings, templates, and authorization records, quit Rightrio and delete the App Group container: <code>~/Library/Group Containers/B4F699J6B2.com.hyrulelinks.Rightrio/</code>.</p>
+      </details>
+      <details>
+        <summary>How do I uninstall Rightrio?</summary>
+        <p>Quit Rightrio and move it from Applications to the Trash. You can confirm that its Finder extension is gone in System Settings → General → Login Items &amp; Extensions. The App Group container is not automatically removed; to clear local settings and folder access, delete it as described above.</p>
+      </details>
+    </div>
+
+    <div class="contact-box">
+      <p>Still stuck, or have an idea?</p>
+      <p class="mail"><a class="btn-mail" href="mailto:42_raisins.finer@icloud.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7.2l8.5 6 8.5-6"/></svg>Contact support</a></p>
+    </div>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav aria-label="Footer navigation">
+      <a href="../index.html">Apps</a>
+      <a href="../pixtrio/index.html">Pixtrio</a>
+      <a href="index.html">Rightrio</a>
+      <a class="lang" href="../../rightrio/support.html" hreflang="zh-CN" lang="zh-CN">中文</a>
+    </nav>
+    <p>© 2026 onekilohz</p>
+  </div>
+</footer>
+
+</body>
+</html>
