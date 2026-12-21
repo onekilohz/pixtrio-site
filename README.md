@@ -18,5 +18,5 @@ There is no build step: edit the HTML, CSS, or assets directly and push to `main
 
 - Pixtrio’s App Store metadata links to `/`, `/en/`, `/privacy.html`, `/support.html`, `/en/privacy.html`, and `/en/support.html`; keep those paths working.
 - Rightrio’s App Store privacy/support URLs are the `/rightrio/...` pages.
-- The Rightrio product-page showcase image is `assets/rightrio-window-zh.webp` (the Rightrio Finder Menu settings window, transparent background).
+- The Rightrio product-page showcase image is `assets/rightrio-window-zh.webp` (Rightrio Finder Menu settings window, transparent background, 1800×1360 native Retina capture).
 - The site is fully static: no cookies, analytics, external fonts, or JavaScript.
